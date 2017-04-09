@@ -14,3 +14,11 @@ On the future direction of spreadsheet-like systems:
 On the future of IDE-like systems:
 
 - https://news.ycombinator.com/item?id=13144679
+
+On changing the shape of data (something spreadsheets make relatively easy via the visual+spatial connection):
+
+- https://news.ycombinator.com/item?id=13312111
+
+On Windows CMD and built-in programming capabilities:
+
+- https://news.ycombinator.com/item?id=13324018
