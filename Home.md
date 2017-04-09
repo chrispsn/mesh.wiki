@@ -10,3 +10,7 @@ Thoughts on using JS as the spreadsheet language (as opposed to a traditional Ex
 On the future direction of spreadsheet-like systems:
 
 - https://www.reddit.com/r/excel/comments/4q0dcb/excel_best_practice_use_power_tools/
+
+On the future of IDE-like systems:
+
+- https://news.ycombinator.com/item?id=13144679
