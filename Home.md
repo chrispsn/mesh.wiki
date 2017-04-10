@@ -32,3 +32,7 @@ On auto-formatting code:
 On cramming multi-D data into a 2D plane:
 
 - https://www.reddit.com/r/math/comments/5ssdu9/found_the_map_of_mathematics_na%C3%AFve_so_we_made_our/ddhgcj1/
+
+On the benefits of Excel Tables (maybe not relevant for this):
+
+- https://www.reddit.com/r/excel/comments/5wwvpz/why_does_it_seem_like_everyone_hates_table_format/
