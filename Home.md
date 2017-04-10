@@ -7,6 +7,10 @@ Thoughts on using JS as the spreadsheet language (as opposed to a traditional Ex
 
 - https://en.wikipedia.org/wiki/Rule_of_least_power
 
+On actually implementing a spreadsheet:
+
+- https://www.reddit.com/r/programming/comments/5skn9j/project_increasing_the_limit_of_number_of_columns/
+
 On the future direction of spreadsheet-like systems:
 
 - https://www.reddit.com/r/excel/comments/4q0dcb/excel_best_practice_use_power_tools/
