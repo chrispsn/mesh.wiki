@@ -41,3 +41,7 @@ On cramming multi-D data into a 2D plane:
 On the benefits of Excel Tables (maybe not relevant for this):
 
 - https://www.reddit.com/r/excel/comments/5wwvpz/why_does_it_seem_like_everyone_hates_table_format/
+
+General 'hmm':
+
+- https://twitter.com/garybernhardt/status/852040948561330176
