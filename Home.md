@@ -10,6 +10,7 @@ Thoughts on using JS as the spreadsheet language (as opposed to a traditional Ex
 On actually implementing a spreadsheet:
 
 - https://www.reddit.com/r/programming/comments/5skn9j/project_increasing_the_limit_of_number_of_columns/
+- http://aosabook.org/en/posa/from-socialcalc-to-ethercalc.html
 
 On the future direction of spreadsheet-like systems:
 
