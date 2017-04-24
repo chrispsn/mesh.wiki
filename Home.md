@@ -11,6 +11,7 @@ On actually implementing a spreadsheet:
 
 - https://www.reddit.com/r/programming/comments/5skn9j/project_increasing_the_limit_of_number_of_columns/
 - http://aosabook.org/en/posa/from-socialcalc-to-ethercalc.html
+- http://stackoverflow.com/a/1391467
 
 On the future direction of spreadsheet-like systems:
 
