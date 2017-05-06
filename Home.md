@@ -13,6 +13,7 @@ On actually implementing a spreadsheet:
 - http://aosabook.org/en/posa/from-socialcalc-to-ethercalc.html
 - http://stackoverflow.com/a/1391467
 - http://stackoverflow.com/questions/1510778/are-javascript-arrays-sparse
+- https://github.com/stencila/stencila/issues/118
 
 On the future direction of spreadsheet-like systems:
 
