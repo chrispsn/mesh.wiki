@@ -46,6 +46,10 @@ On the benefits of Excel Tables (maybe not relevant for this):
 
 - https://www.reddit.com/r/excel/comments/5wwvpz/why_does_it_seem_like_everyone_hates_table_format/
 
+On the bloat of Electron:
+
+- https://news.ycombinator.com/item?id=14245183
+
 General 'hmm':
 
 - https://twitter.com/garybernhardt/status/852040948561330176
