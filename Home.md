@@ -53,3 +53,4 @@ On the bloat of Electron:
 General 'hmm':
 
 - https://twitter.com/garybernhardt/status/852040948561330176
+- https://news.ycombinator.com/item?id=14131809
