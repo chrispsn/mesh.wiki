@@ -6,7 +6,7 @@ Notes on other 'new spreadsheet' tech:
 Thoughts on using JS as the spreadsheet language (as opposed to a traditional Excel-like language):
 
 - https://en.wikipedia.org/wiki/Rule_of_least_power
-- Key weakness is that JS is by nature imperative; basically a sequential order of operations, rather than Excel's calculation tree
+- Key weakness is that JS is by nature imperative; basically a sequential order of operations, rather than Excel's calculation tree. Without forcing the programmer to adopt cells via a library, you have to run the whole file each time
 
 On actually implementing a spreadsheet:
 
@@ -31,6 +31,7 @@ On the future of IDE-like systems:
 On changing the shape of data (something spreadsheets make relatively easy via the visual+spatial connection):
 
 - https://news.ycombinator.com/item?id=13312111
+- https://github.com/hopsoft/goldmine
 
 On Windows CMD and built-in programming capabilities:
 
