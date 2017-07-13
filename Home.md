@@ -58,3 +58,4 @@ General 'hmm':
 - https://twitter.com/garybernhardt/status/852040948561330176
 - https://news.ycombinator.com/item?id=14131809
 - https://news.ycombinator.com/item?id=14701460
+- https://twitter.com/garybernhardt/status/646051497482948609?refsrc=email&s=11
