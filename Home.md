@@ -19,6 +19,7 @@ On the future direction of spreadsheet-like systems:
 
 - https://www.reddit.com/r/excel/comments/4q0dcb/excel_best_practice_use_power_tools/
 - https://news.ycombinator.com/item?id=13446715 (mostly for the comments)
+- https://twitter.com/garybernhardt/status/626531903537963008?refsrc=email&s=11
 
 On the future of IDE-like systems:
 
