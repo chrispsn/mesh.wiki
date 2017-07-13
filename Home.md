@@ -6,6 +6,7 @@ Notes on other 'new spreadsheet' tech:
 Thoughts on using JS as the spreadsheet language (as opposed to a traditional Excel-like language):
 
 - https://en.wikipedia.org/wiki/Rule_of_least_power
+- Key weakness is that JS is by nature imperative; basically a sequential order of operations, rather than Excel's calculation tree
 
 On actually implementing a spreadsheet:
 
