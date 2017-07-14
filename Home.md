@@ -33,6 +33,9 @@ On changing the shape of data (something spreadsheets make relatively easy via t
 - https://news.ycombinator.com/item?id=13312111
 - https://github.com/hopsoft/goldmine
 
+On a spreadsheet interface being ideal for display of data (and its separation from logic):
+- https://twitter.com/garybernhardt/status/877031280419815425
+
 On Windows CMD and built-in programming capabilities:
 
 - https://news.ycombinator.com/item?id=13324018
