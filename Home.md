@@ -28,6 +28,7 @@ On the future direction of spreadsheet-like systems:
 - https://news.ycombinator.com/item?id=13446715 (mostly for the comments)
 - https://twitter.com/garybernhardt/status/626531903537963008?refsrc=email&s=11
 - https://github.com/johnkerl/miller
+- https://news.ycombinator.com/item?id=13978271
 
 On the future of IDE-like systems:
 
