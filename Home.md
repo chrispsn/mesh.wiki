@@ -69,3 +69,4 @@ General 'hmm':
 - https://news.ycombinator.com/item?id=14701460
 - https://twitter.com/garybernhardt/status/646051497482948609?refsrc=email&s=11
 - https://news.ycombinator.com/item?id=14703098
+- https://harc.ycr.org/
