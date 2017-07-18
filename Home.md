@@ -36,6 +36,7 @@ On changing the shape of data (something spreadsheets make relatively easy via t
 
 - https://news.ycombinator.com/item?id=13312111
 - https://github.com/hopsoft/goldmine
+- https://news.ycombinator.com/item?id=14448911
 
 On a spreadsheet interface being ideal for display of data (and its separation from logic):
 
