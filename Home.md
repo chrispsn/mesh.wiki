@@ -43,6 +43,7 @@ On changing the shape of data (something spreadsheets make relatively easy via t
 On a spreadsheet interface being ideal for display of data (and its separation from logic):
 
 - https://twitter.com/garybernhardt/status/877031280419815425
+- https://twitter.com/derspiny/status/829846329857802242
 
 On Windows CMD and built-in programming capabilities:
 
