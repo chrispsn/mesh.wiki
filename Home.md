@@ -22,6 +22,7 @@ On actually implementing a spreadsheet:
 - https://github.com/stencila/stencila/issues/118
 - https://news.ycombinator.com/item?id=13689765
 - https://stackoverflow.com/questions/2402953/javascript-data-grid-for-millions-of-rows
+- https://news.ycombinator.com/item?id=12570157
 
 On the future direction of spreadsheet-like systems:
 
