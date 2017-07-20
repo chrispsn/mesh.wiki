@@ -69,6 +69,11 @@ On the bloat of Electron:
 
 - https://news.ycombinator.com/item?id=14245183
 
+JS infrastructure that's written in JS and therefore can be run or be ported to Windows JScript:
+
+- https://github.com/Microsoft/TypeScript/blob/master/lib/tsc.js
+- https://github.com/google/closure-compiler-js
+
 General 'hmm':
 
 - https://twitter.com/garybernhardt/status/852040948561330176
