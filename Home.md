@@ -25,6 +25,10 @@ On actually implementing a spreadsheet:
 - https://stackoverflow.com/questions/2402953/javascript-data-grid-for-millions-of-rows
 - https://news.ycombinator.com/item?id=12570157
 
+On data structures for records:
+
+- https://youtu.be/HjyyREM0egw?t=886
+
 On the future direction of spreadsheet-like systems:
 
 - https://www.reddit.com/r/excel/comments/4q0dcb/excel_best_practice_use_power_tools/
