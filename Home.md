@@ -9,6 +9,10 @@ On the ubiquity of spreadsheets:
 
 - https://news.ycombinator.com/item?id=12570233
 
+On declarative spreadsheets:
+
+- http://ramblings.mcpher.com/Home/excelquirks/json/declaritive
+
 Thoughts on using JS as the spreadsheet language (as opposed to a traditional Excel-like language):
 
 - https://en.wikipedia.org/wiki/Rule_of_least_power
