@@ -33,6 +33,10 @@ On data structures for records:
 
 - https://youtu.be/HjyyREM0egw?t=886
 
+On high-performance JavaScript and fixed-datatype arrays:
+
+- http://www.thomcc.io/2015/09/06/high-performance-javascript.html
+
 On the future direction of spreadsheet-like systems:
 
 - https://www.reddit.com/r/excel/comments/4q0dcb/excel_best_practice_use_power_tools/
