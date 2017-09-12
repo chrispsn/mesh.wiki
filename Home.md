@@ -45,6 +45,10 @@ On the future direction of spreadsheet-like systems:
 - https://github.com/johnkerl/miller
 - https://news.ycombinator.com/item?id=13978271
 
+On developer UX:
+
+- https://news.ycombinator.com/item?id=14909476
+
 On the future of IDE-like systems:
 
 - https://news.ycombinator.com/item?id=13144679
