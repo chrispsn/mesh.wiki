@@ -44,6 +44,7 @@ On the future direction of spreadsheet-like systems:
 - https://twitter.com/garybernhardt/status/626531903537963008?refsrc=email&s=11
 - https://github.com/johnkerl/miller
 - https://news.ycombinator.com/item?id=13978271
+- https://news.ycombinator.com/item?id=15262660
 
 On developer UX:
 
