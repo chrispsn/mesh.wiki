@@ -49,6 +49,7 @@ On the future direction of spreadsheet-like systems:
 On developer UX:
 
 - https://news.ycombinator.com/item?id=14909476
+- https://news.ycombinator.com/item?id=12448545
 
 On the future of IDE-like systems:
 
