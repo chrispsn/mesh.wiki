@@ -58,6 +58,7 @@ On the future of IDE-like systems:
 - https://news.ycombinator.com/item?id=13379597
 - Lamdu https://news.ycombinator.com/item?id=14754746
 - Skov https://news.ycombinator.com/item?id=13093063
+- https://news.ycombinator.com/item?id=14290909
 
 On changing the shape of data (something spreadsheets make relatively easy via the visual+spatial connection):
 
