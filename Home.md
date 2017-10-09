@@ -79,6 +79,10 @@ On auto-formatting code:
 
 - https://news.ycombinator.com/item?id=13365470
 
+On data/file compression:
+
+- https://www.youtube.com/watch?v=bJ9r8LMU9bQ
+
 On cramming multi-D data into a 2D plane:
 
 - https://www.reddit.com/r/math/comments/5ssdu9/found_the_map_of_mathematics_na%C3%AFve_so_we_made_our/ddhgcj1/
