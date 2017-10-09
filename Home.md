@@ -81,7 +81,7 @@ On auto-formatting code:
 
 On data/file compression:
 
-- https://www.youtube.com/watch?v=bJ9r8LMU9bQ
+- https://github.com/bup/bup
 
 On cramming multi-D data into a 2D plane:
 
