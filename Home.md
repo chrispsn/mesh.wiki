@@ -95,6 +95,10 @@ On the bloat of Electron:
 
 - https://news.ycombinator.com/item?id=14245183
 
+On spreadsheet errors (and tools to fix them):
+
+- https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/melford-tr-Jan2017-1.pdf
+
 JS infrastructure that's written in JS and therefore can be run or be ported to Windows JScript:
 
 - https://github.com/Microsoft/TypeScript/blob/master/lib/tsc.js
