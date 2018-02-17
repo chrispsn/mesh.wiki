@@ -6,6 +6,7 @@ Notes on other 'new spreadsheet' tech:
 - http://siag.nu/siag/
 - http://nsl.com/papers/spreadsheet.htm
 - http://strlen.com/treesheets/
+- Google Sheets formulas: https://support.google.com/docs/table/25273?hl=en
 
 On the ubiquity of spreadsheets:
 
