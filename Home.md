@@ -6,6 +6,8 @@ Notes on other 'new spreadsheet' tech:
 - http://siag.nu/siag/
 - http://nsl.com/papers/spreadsheet.htm
 - http://nsl.com/papers/excel.htm
+- http://archive.vector.org.uk/art10500650
+- http://archive.vector.org.uk/art10500340
 - http://strlen.com/treesheets/
 - Google Sheets formulas: https://support.google.com/docs/table/25273?hl=en
 
