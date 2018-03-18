@@ -5,6 +5,7 @@ Notes on other 'new spreadsheet' tech:
 - https://news.ycombinator.com/item?id=11351835
 - http://siag.nu/siag/
 - http://nsl.com/papers/spreadsheet.htm
+- http://nsl.com/papers/excel.htm
 - http://strlen.com/treesheets/
 - Google Sheets formulas: https://support.google.com/docs/table/25273?hl=en
 
