@@ -9,6 +9,7 @@ Notes on other 'new spreadsheet' tech:
 - http://archive.vector.org.uk/art10500650
 - http://archive.vector.org.uk/art10500340
 - http://strlen.com/treesheets/
+- http://blog.stenci.la/introducing-sheets/
 - Google Sheets formulas: https://support.google.com/docs/table/25273?hl=en
 
 On the ubiquity of spreadsheets:
