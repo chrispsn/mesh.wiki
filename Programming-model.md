@@ -2,4 +2,6 @@ Excel's programming model uses a flat pool of cells. The UI for those cells is a
 
 Mesh's programming model uses a pool of cells^ with optional nesting. The UI is a 2D grid in display and in user interaction, but all references are to names. Formula references are not really to other 'cells', but to names, and formulas may output data of arbitrary length - the user interface will expand the cells 'occupied' as needed. Some data structure is allowed, which means it can be harder to change the layout of data within the program than in a traditional spreadsheet (note this could be made this easier if needed); on the other hand, it means the program will maintain some invariants which prevent errors such as formulas not always referencing all data that is intended, and it may also facilitate some speedups for repeated functions that could be made faster if they could share some computation (eg hash tables).
 
+In the specific case of Mesh's JavaScript implementation, the traditional data structures such as arrays and objects do not allow for self-references without the use of special 'getters'. This makes expressing some ideas harder than in Excel (eg a table that refers to prior or current rows and columns), but not impossible.
+
 ^ 'Cells' in the sense of data that is memoised on calculation and refers to other cells, not in the sense of having a grid position.
