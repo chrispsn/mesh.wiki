@@ -1,3 +1,3 @@
-# For spreadsheet users
+# Spreadsheet users
 
 * Comparison to Excel
