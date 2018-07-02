@@ -1,5 +1,3 @@
-# FAQ
-
 ## Can I import my existing Excel spreadsheets into Mesh?
 
 Not directly, but if you're running Mesh in Internet Explorer 11, you can make Mesh talk to Excel:
